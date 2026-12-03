@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>not-so-null</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="doted" id="top">
+    <div id="page">
+      <header>
+        <div id="header-main-content">
+          <div id="header-title">
+            <img class="pixel" src="public/img/cabeca.png" alt="me" />
+            <div>
+              <p id="header-path">~/www/</p>
+              <h1>
+                <a href="index.html">not-so-null</a
+                ><span id="header-domain">.neocities.org</span>
+              </h1>
+            </div>
+          </div>
+          <div id="visitors">
+            <p>visitors</p>
+            <p class="counter">000001</p>
+          </div>
+        </div>
+        <div id="header-text-carousel">
+          <div class="carousel-group">
+            <span>Welcome to my place on the internet *</span>
+            <span>Hand made, no cookies *</span>
+            <span>Sign the guestbook before you leave *</span>
+          </div>
+          <div class="carousel-group" aria-hidden="true">
+            <span>Welcome to my place on the internet *</span>
+            <span>Hand made, no cookies *</span>
+            <span>Sign the guestbook before you leave *</span>
+          </div>
+        </div>
+      </header>
+
+      <div id="layout">
+        <div id="sidebar">
+          <nav class="window dark" aria-label="Site pages">
+            <h2 class="window-bar accent">menu</h2>
+            <ul class="menu">
+              <li>
+                <a href="index.html" aria-current="page"
+                  ><span>home</span><small>/</small></a
+                >
+              </li>
+              <li>
+                <a href="pages/about.html"
+                  ><span>about</span><small>/about</small></a
+                >
+              </li>
+              <li>
+                <a href="pages/cookbook.html"
+                  ><span>cookbook</span><small>/cookbook</small></a
+                >
+              </li>
+              <li>
+                <a href="pages/projects.html"
+                  ><span>projects</span><small>/projects</small></a
+                >
+              </li>
+              <li>
+                <a href="pages/blog.html"
+                  ><span>blog</span><small>/blog</small></a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <section class="window dark">
+            <h2 class="window-bar">now</h2>
+            <div class="window-body">
+              <dl class="now">
+                <dt>reading</dt>
+                <dd>Neuromancer</dd>
+                <dt>mood</dt>
+                <dd>
+                  <span class="progress"
+                    ><span class="green" style="--value: 70%"></span
+                  ></span>
+                </dd>
+              </dl>
+              <a class="now-playing" href="https://www.last.fm/user/Colossusnd">
+                <img
+                  src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Colossusnd&amp;count=1&amp;width=260&amp;radius=0&amp;profile=off&amp;bg_color=141a14&amp;text_color=f6f8f1&amp;artist_color=a6bc80&amp;meta_color=688e26&amp;accent_color=688e26&amp;logo_color=c3423f"
+                  alt="last song I listened to"
+                />
+              </a>
+            </div>
+          </section>
+
+          <a class="note" href="index.html#guestbook">
+            <p>sign my guestbook</p>
+            <p>say hi before you leave</p>
+          </a>
+        </div>
+
+        <main>
+          <section class="window span-4 rows-2">
+            <div class="window-bar accent">
+              <span>welcome.exe</span
+              ><span class="window-controls" aria-hidden="true"
+                ><i>_</i><i>□</i><i>×</i></span
+              >
+            </div>
+            <div class="window-body soft">
+              <div class="tv-row">
+                <button
+                  type="button"
+                  id="tv"
+                  aria-label="Change the TV channel"
+                >
+                  <img
+                    class="pixel"
+                    src="public/img/Sprite-0001-tv-tochiba.png"
+                    alt=""
+                  />
+                  <span id="tv-screen">
+                    <span data-channel
+                      ><img class="pixel" src="public/img/cabeca.png" alt=""
+                    /></span>
+                    <span data-channel hidden
+                      ><span class="sprite" data-sheet="girando"></span
+                    ></span>
+                    <span data-channel hidden
+                      ><span class="sprite" data-sheet="tampa"></span
+                    ></span>
+                    <span data-channel class="on-air" hidden
+                      ><span>ON AIR:</span><span>COOKBOOK</span></span
+                    >
+                    <span class="scanlines"></span>
+                    <span id="tv-label">CH 01</span>
+                  </span>
+                </button>
+                <div>
+                  <h2 class="page-title">hi! I'm<br />Null.</h2>
+                  <p>
+                    This is my corner on the internet
+                  </p>
+                  <p class="actions">
+                    <a class="button primary" href="pages/about.html"
+                      >about me →</a
+                    >
+                    <a class="button" href="#guestbook">sign the guestbook</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="window dark span-2">
+            <div class="window-body">
+              <p class="kicker">local time</p>
+              <p id="clock">--:--:--</p>
+              <p class="mono" id="date"></p>
+            </div>
+          </section>
+
+          <section class="window span-2">
+            <div class="window-bar">
+              <span>recipe-of-the-week</span
+              ><span class="window-controls" aria-hidden="true"
+                ><i>_</i><i>□</i><i>×</i></span
+              >
+            </div>
+            <div class="window-body">
+              <div class="construction">
+                <p>under construction</p>
+              </div>
+              <a class="more" href="pages/cookbook.html">see the cookbook →</a>
+            </div>
+          </section>
+
+          <section class="window span-3">
+            <div class="window-bar">
+              <span>blog / latest posts</span
+              ><span class="window-controls" aria-hidden="true"
+                ><i>_</i><i>□</i><i>×</i></span
+              >
+            </div>
+            <div class="window-body">
+              <h2>latest posts</h2>
+              <div class="construction">
+                <p>under construction</p>
+              </div>
+              <a class="more" href="pages/blog.html">all posts →</a>
+            </div>
+          </section>
+
+          <section class="window span-3">
+            <div class="window-bar">
+              <span>projects.zip</span
+              ><span class="window-controls" aria-hidden="true"
+                ><i>_</i><i>□</i><i>×</i></span
+              >
+            </div>
+            <div class="window-body pale">
+              <h2>working on</h2>
+              <div class="construction">
+                <p>under construction</p>
+              </div>
+              <a class="more" href="pages/projects.html">see all projects →</a>
+            </div>
+          </section>
+
+          <section class="window span-4" id="guestbook">
+            <div class="window-bar accent">
+              <span>guestbook.exe</span
+              ><span class="window-controls" aria-hidden="true"
+                ><i>_</i><i>□</i><i>×</i></span
+              >
+            </div>
+            <div class="window-body">
+              <h2>guestbook</h2>
+              <p class="muted">
+                Leave a note, a recipe or just a hi. The guestbook is hosted by
+                Atabook.
+              </p>
+              <iframe
+                id="guestbook-frame"
+                src="https://not-so-null.atabook.org/"
+                title="guestbook"
+              ></iframe>
+              <a class="more" href="https://not-so-null.atabook.org/"
+                >open the guestbook →</a
+              >
+            </div>
+          </section>
+
+          <div
+            class="results span-2"
+            style="
+              width: 200px;
+              background-color: #fff;
+              color: #000;
+              display: block;
+              padding: 10px;
+              border: 1px solid;
+              margin: 0 auto;
+              align-self: start;
+            "
+          >
+            <p style="margin: 0">This page is protected by a</p>
+            <h1 class="title" style="margin: 0">BUTTERFLY</h1>
+            <img
+              class="image"
+              style="max-width: 160px; border: 1px solid"
+              alt="BUTTERFLY"
+              src="https://i.ibb.co/wwhYvRp/butterfly.jpg"
+            />
+            <p class="description">
+              The Large Blue butterfly is a species of carnivorous butterfly,
+              and went extinct in Britain in 1979. It has since been
+              reintroduced with new conservation methods.
+            </p>
+            <small>
+              <a href="https://hekate.neocities.org"
+                >Want your own? Visit hekate.neocities.org!</a
+              >
+            </small>
+          </div>
+
+          <div class="construction span-6">
+            <p>this site is always under construction · come back soon!</p>
+          </div>
+        </main>
+      </div>
+
+      <footer>
+        <span>hand made with html, css and coffee</span>
+        <span>© 2026 not-so-null · <a href="#top">back to top ↑</a></span>
+      </footer>
+    </div>
+  </body>
+</html>
